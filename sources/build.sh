@@ -13,4 +13,4 @@ python3 sources/build_fjellrune.py --ufo sources/ufo
 (cd sources && gftools builder config.yaml)
 python3 sources/tools/add_stat.py fonts/ttf fonts/webfonts
 python3 sources/build_specimen.py --fonts fonts/webfonts --ttf fonts/ttf --out documentation/specimen/index.html
-rvfont check-shaping sources/tools/medallion_cases.json fonts/ttf/Fjellrune-Regular.ttf
+font-tools check-shaping sources/tools/medallion_cases.json fonts/ttf/Fjellrune-Regular.ttf

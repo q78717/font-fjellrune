@@ -24,7 +24,7 @@ font-fjellrune/
 ├── AUTHORS.txt                   # Copyright holders
 ├── CONTRIBUTORS.txt              # Project contributors
 ├── DESIGN.md                     # Architectural specification
-├── Makefile                      # help, venv, clean; build, test, qa, proof, images, update from font-tools (.rvfont.mk)
+├── Makefile                      # help, venv, clean; build, test, qa, proof, images, update from font-tools (.font-tools.mk)
 ├── OFL.txt                       # SIL Open Font License 1.1
 ├── README.md                     # User & developer documentation
 ├── requirements.in               # Top-level build dependencies
