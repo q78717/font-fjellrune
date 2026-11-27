@@ -42,10 +42,11 @@ Fjellrune is a display face: it reads best at 28 px and up, and medallions at 48
 
 ## Building from source
 
-Every glyph is a short Python function in `sources/build_fjellrune.py` that constructs blade-cut polygons, merges them with `skia-pathops`, computes class kerning across glyph profiles, and writes the UFO source in `sources/ufo/`; [gftools builder](https://github.com/googlefonts/gftools) then compiles and hints the fonts. The repository follows the [Google Fonts project template](https://github.com/googlefonts/googlefonts-project-template).
+Every glyph is a short Python function in `sources/build_fjellrune.py` that constructs blade-cut polygons, merges them with `skia-pathops`, computes class kerning across glyph profiles, and writes the UFO source in `sources/ufo/`; [gftools builder](https://github.com/googlefonts/gftools) then compiles and hints the fonts. The repository follows the [Google Fonts project template](https://github.com/googlefonts/googlefonts-project-template). The shared `make` targets and CI workflows come from [font-tools](https://github.com/q78717/font-tools).
 
 ```sh
-make build    # sets up venv/ from requirements.txt, then runs sources/build.sh
+make build    # sets up the venv (../.venv-fonts if present, else venv/), then runs sources/build.sh
+make qa       # checks the fonts with FontBakery (googlefonts + universal profiles)
 make test     # checks the fonts with fontspector (cargo binstall fontspector)
 make proof    # HTML proofs in out/proof (cargo binstall diffenator3)
 make images   # redraws the PNG images in documentation/images
@@ -53,7 +54,7 @@ make images   # redraws the PNG images in documentation/images
 
 `sources/build.sh` is the single build command: it writes `sources/ufo/`, compiles `sources/config.yaml` into `fonts/ttf/` and `fonts/webfonts/`, rebuilds `documentation/specimen/index.html`, and smoke-tests the medallion feature.
 
-Dependencies are listed in `requirements.in`; `make update` regenerates the pinned `requirements.txt`. To check with FontBakery instead of fontspector, use a separate environment: `pip install -r requirements-qa.txt`.
+Dependencies are listed in `requirements.in`; `make update` regenerates the pinned `requirements.txt`. FontBakery (`make qa`) uses a separate environment built from `requirements-qa.txt`.
 
 ## Licence
 

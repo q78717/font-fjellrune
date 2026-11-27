@@ -1,0 +1,45 @@
+{
+  "<RV>": [
+    "monogram.ring",
+    "R.mono2l",
+    "V.mono2r",
+    "monogram.end"
+  ],
+  "<TH>": [
+    "monogram.ring",
+    "T.mono2l",
+    "H.mono2r",
+    "monogram.end"
+  ],
+  "<odin>": [
+    "less",
+    "o",
+    "d",
+    "i",
+    "n",
+    "greater"
+  ],
+  "<odn>": [
+    "monogram.ring",
+    "O.mono3l",
+    "D.mono3c",
+    "N.mono3r",
+    "monogram.end"
+  ],
+  "<Q>": [
+    "monogram.ring",
+    "Q.mono1",
+    "monogram.end"
+  ],
+  "a < b > c": [
+    "a",
+    "space",
+    "less",
+    "space",
+    "b",
+    "space",
+    "greater",
+    "space",
+    "c"
+  ]
+}

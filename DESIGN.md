@@ -24,7 +24,7 @@ font-fjellrune/
 ├── AUTHORS.txt                   # Copyright holders
 ├── CONTRIBUTORS.txt              # Project contributors
 ├── DESIGN.md                     # Architectural specification
-├── Makefile                      # Standard build, test, proof, images, and update targets
+├── Makefile                      # help, venv, clean; build, test, qa, proof, images, update from font-tools (.rvfont.mk)
 ├── OFL.txt                       # SIL Open Font License 1.1
 ├── README.md                     # User & developer documentation
 ├── requirements.in               # Top-level build dependencies
@@ -43,7 +43,7 @@ font-fjellrune/
     ├── build_specimen.py         # Specimen compiler
     ├── config.yaml               # gftools builder configuration
     ├── specimen_template.html    # Interactive specimen template
-    ├── tools/                    # STAT builder, image renderer, medallion smoke test
+    ├── tools/                    # STAT builder, README image renderer, medallion test cases
     └── ufo/Fjellrune-Regular.ufo # Generated UFO source
 ```
 
