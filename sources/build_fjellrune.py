@@ -42,6 +42,7 @@ from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.recordingPen import RecordingPen
 from fontTools.pens.reverseContourPen import ReverseContourPen
 from fontTools.pens.transformPen import TransformPen
+from font_tools.metrics import apply as apply_vertical_metrics, ink_extents
 
 # --------------------------------------------------------------------------------------
 # Design constants (1000 UPM font-unit coordinate space)
@@ -2125,9 +2126,7 @@ def vertical_metrics(glyphs):
     ys = [path_bounds(g["path"]) for g in glyphs.values() if path_bounds(g["path"]) is not None]
     ymax = max(b[3] for b in ys)
     ymin = min(b[1] for b in ys)
-    asc = int(math.ceil(ymax / 10.0) * 10)
-    desc = int(math.floor(ymin / 10.0) * 10)
-    return asc, desc
+    return ink_extents(ymin, ymax)
 
 
 def production_name(name, unicodes):
@@ -2168,12 +2167,9 @@ def write_ufo(path_out):
     )
     info.unitsPerEm = UPM
     asc, desc = vertical_metrics(glyphs)
-    info.ascender, info.descender = asc, desc
+    apply_vertical_metrics(info, asc, desc, UPM)
     info.xHeight = XH
     info.capHeight = CAP
-    info.openTypeHheaAscender, info.openTypeHheaDescender, info.openTypeHheaLineGap = asc, desc, 0
-    info.openTypeOS2TypoAscender, info.openTypeOS2TypoDescender, info.openTypeOS2TypoLineGap = asc, desc, 0
-    info.openTypeOS2WinAscent, info.openTypeOS2WinDescent = asc, -desc
     info.openTypeOS2Selection = [7, 8]
     info.openTypeOS2Type = []
     info.openTypeOS2VendorID = "FJEL"
