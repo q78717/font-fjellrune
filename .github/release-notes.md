@@ -13,9 +13,4 @@
 - FontBakery's Google Fonts profile passes with 0 FAILs
 
 **What's in the zip**
-- `ttf/`: `Fjellrune-Regular.ttf` for desktop apps
-- `webfonts/`: `Fjellrune-Regular.woff2` for websites
-- `Fjellrune-Specimen.html`: interactive self-contained specimen page, works offline
-- `OFL.txt`: SIL Open Font License 1.1
-
-Fjellrune is a display face. It reads best at 28 px and up, and medallions at 48 px and up.
+_Generated from the fonts when the release is published (`font-tools release-notes`)._
