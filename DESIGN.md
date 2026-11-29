@@ -43,7 +43,7 @@ font-fjellrune/
     ├── build_specimen.py         # Specimen compiler
     ├── config.yaml               # gftools builder configuration
     ├── specimen_template.html    # Interactive specimen template
-    ├── tools/                    # STAT builder, README image renderer, medallion test cases
+    ├── tools/                    # README image renderer (the STAT step is `font-tools add-stat`), medallion test cases
     └── ufo/Fjellrune-Regular.ufo # Generated UFO source
 ```
 
