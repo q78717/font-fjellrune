@@ -6,6 +6,19 @@ Fjellrune is an angular Nordic display typeface inspired by Elder Futhark geomet
 
 **[See the specimen](https://q78717.github.io/font-fjellrune/)** · **[Download the fonts](https://github.com/q78717/font-fjellrune/releases/latest)**
 
+## Goals
+- Fjellrune: an angular Nordic display typeface, free under the SIL Open Font License.
+- Built reproducibly from source with the shared font-tools pipeline.
+- Accepted into Google Fonts.
+
+## Features
+- Letters, figures, symbols and Elder Futhark runes from straight, blade-cut strokes.
+- Rune-shield medallions: type `<RV>` (one to three letters) for an octagonal medallion.
+- Specimen site at q78717.github.io/font-fjellrune.
+
+## Status
+Ready for a Google Fonts submission: METADATA.pb done, `font-tools gf-check` passes (2026-12-19). Open items: `todos.md`, section "font-fjellrune".
+
 ## Rune-Shield Medallions & Elder Futhark
 
 Type one to three letters between `<` and `>` and Fjellrune sets them inside an octagonal Nordic rune-shield medallion: `<RV>`, `<TH>`, `<ODN>`, `<Q>`. Lowercase works too.
